@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    font-family:arial;
+    border:border-box;
+}
+.navbar{
+    height:60px;
+    background-color: rgb(22, 25, 25);
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.border{
+    border:2px solid black;
+}
+.border:hover{
+    border:2px solid white;
+}
+.nav-address{
+    color:white;
+}
+.address1{
+    font-weight: 200;
+    font-size: 1 rem;
+    margin-left:15px;
+}
+.address2{
+    font-weight:500px;
+    font-size:1.5rem;
+}
+.searchbar{
+    display:flex;
+    align-items: center;
+
+}
+#language{
+    align-items: center;
+}
+.lang{
+    display:flex;
+    align-items: center;
+}
+.signin{
+    display:flex;
+    align-items: center;
+    color:white;
+}
+.topbody{
+    background-image: url("image copy 12.png");
+    height:400px;
+    width:100%;
+    background-repeat: contain;
+}
+.nav2{
+    height:50px;
+    display:flex;
+    justify-content: white;
+    background-color:rgb(22, 25, 25);
+}
+.nav2icon{
+    list-style-type: none;
+    margin-top:10px;
+    padding:0;
+}
+.nav2icon li{
+    display:inline;
+    color:white;
+    justify-content: space-evenly;
+    padding:18px;
+    margin-top:16px;
+}
+.nav2icon li:hover{
+    border: 2px solid white;
+}
+.searchbar:hover{
+    border:2px solid white;
+}
+.nav-address:hover{
+    border:2px solid white;
+}
+.signin:hover{
+    border:2px solid white;
+}
+.order:hover{
+    border:2px solid white;
+}
+.car:hover{
+    border:2px solid white;
+}
+.lowbody{
+    height:800px;
+    width:100%;
+    background-color: #F2F2F2;
+    display:flex;
+    flex-wrap:wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.box1{
+    width:23%;
+    background-color:white;
+}
+.box{
+    height:350px;
+    width:23%;
+    background-color:white;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.product{
+    height:280px;
+    width: 80%;
+    background-size: cover;
+    background-repeat:no-repeat;
+}h4{
+    color:teal;
+}
+.foot{
+    height:40px;
+    background-color: #232F3E;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+}
+#footer2{
+    background-color:#131A22;
+    height:300px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    color:white;
+}
+ul{
+    list-style-type: none;
+}
+ul li{
+    padding:10px;
+}
+.lastlogo{
+    height:60px;
+    background-color: #232F3E;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+}
+.imagef{
+    height:50px;
+    width:80px;
+    background-image: url("image copy 11.png");
+    background-size:contain;
+    background-repeat: no-repeat;
+}
+.lastlogon{
+    height:60px;
+    background-color: #131A22;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    flex-direction: column;
+}
